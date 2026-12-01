@@ -707,7 +707,7 @@ metafile = true
 
 [[files]]
 file = "mods/smpphone-0.1.0.jar"
-hash = "8a2b3abb32984acec4c3ed0d9e0c1a8248f13f7a5fe30a6ee48f62d89e4db6cd"
+hash = "ca74ff00b7f33c62fdf07f0a8891a403ac735b77ecd603ef3886fe157267ca09"
 
 [[files]]
 file = "mods/sodium-neoforge-0.8.13_mc1.21.1.pw.toml"

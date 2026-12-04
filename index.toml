@@ -707,7 +707,7 @@ metafile = true
 
 [[files]]
 file = "mods/smpphone-0.1.0.jar"
-hash = "054d7c0a90c35bfb2257a048a6b481e7f7d4cd2a9d0549c79c8ecaed30d8fc08"
+hash = "f4249f953511400ee64ecc6d24587ec831a14f990356d151b2586325f0344c9e"
 
 [[files]]
 file = "mods/sodium-neoforge-0.8.13_mc1.21.1.pw.toml"
@@ -830,4 +830,24 @@ metafile = true
 [[files]]
 file = "shaderpacks/photon_v1.4.zip.pw.toml"
 hash = "12cb65b7dabfb3f4c977fc3e985988aaa07425682b8c29ce87150331612490eb"
+metafile = true
+
+[[files]]
+file = "mods/InventoryProfilesNext-neoforge-1.21.1-2.2.5.pw.toml"
+hash = "4006b9fd23ea888e7449441373cfd8308b7acf40af7898399a332bb8ce0e433d"
+metafile = true
+
+[[files]]
+file = "mods/libIPN-neoforge-1.21.1-6.6.3.pw.toml"
+hash = "66ae590a1bce4d2fde6cb3661e97014177bed1a8651ff04c0dc1b88090987dc5"
+metafile = true
+
+[[files]]
+file = "mods/inventory-tabs-1.4.4+1.21.pw.toml"
+hash = "29da50df0c65031842d56143eede228368b4dc9052434026f14558ad1e1a05f1"
+metafile = true
+
+[[files]]
+file = "mods/kotlinforforge-5.13.0-all.pw.toml"
+hash = "fef8f782731df63263ae022988edf7ed6c54efd540bb8d08df77a51daf805ca2"
 metafile = true

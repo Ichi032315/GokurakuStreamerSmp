@@ -146,7 +146,7 @@ hash = "cc5d40885215474418d3b8467b33e5453d1464aa3cd422a748056f9375fc92b7"
 
 [[files]]
 file = "config/immersive_furniture.json"
-hash = "7f4ba2f28decbf7b7f701473ba49d1fd8f1f7412a0767d9b93f1f25ee499a90c"
+hash = "2a72928436ffedcf66ee9263b7bee216a6585afb1b1d642c09158bbe61e657e1"
 
 [[files]]
 file = "config/immersive-hotbar.json5"

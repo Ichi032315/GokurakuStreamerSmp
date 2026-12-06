@@ -8,7 +8,7 @@
   "requiredCraftingPermissionLevel": 0,
   "autosaveInterval": 60,
   "maxMipLevel": 2,
-  "bakedAtlasSize": 1024,
+  "bakedAtlasSize": 4096,
   "entityAtlasSize": 512,
   "scratchAtlasSize": 512,
   "maxAtlasSize": 8192,

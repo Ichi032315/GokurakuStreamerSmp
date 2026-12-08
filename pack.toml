@@ -1,12 +1,12 @@
 name = "StreamerSMP2"
 author = "Gokuraku"
-version = "2026.12.08-0455"
+version = "2026.12.08-1859"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "2aba2ee17c00732e355e0572123c6ccf730776a4b4ebb09a4f0e2217246a373c"
+hash = "bb70bd1f1beca2b3b4a51f9e6ac084f719d7899b5c66004a9f495b5559f4bacf"
 
 [versions]
 minecraft = "1.21.1"
